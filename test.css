@@ -392,6 +392,13 @@ header button:hover {
 }
 
 @media (max-width: 376px) {
+    .second {
+        display: none;
+    }
+    .third {
+        display: block;
+        text-align: center;
+    }
     .section1 h1 {
         width: 300px;
         padding-left: 10px;
