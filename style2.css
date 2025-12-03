@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header a {
+    color: black;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: red;
+}
+
+header img {
+    width: 150px;
+    padding-left: 13px;
+}
+
+header button:hover {
+    color: black;
+}
+
+.section1 h1 {
+    font-size: 60px;
+    max-width: 40%;
+}
+
+.section1 {
+    font-weight: 200;
+    flex-direction: column;
+}
+
+.section2-texts {
+    width: 30%;
+}
+
+.section2-texts h1 {
+    font-size: 50px;
+    font-weight: 650;
+}
+
+
+.section2 img {
+    height: 400px;
+}
+
+.section3-texts {
+    width: 30%;
+}
+
+.section3-texts h1 {
+    font-size: 50px;
+    font-weight: 650;
+}
+
+.section3 img {
+    height: 400px;
+}
+
+.section4 img {
+    height: 400px;
+}
+
+.section4-texts {
+    width: 30%;
+}
+
+.section4-texts h1 {
+    font-size: 50px;
+    font-weight: 650;
+}
+
+.section5-texts {
+    width: 30%;
+}
+
+.section50-texts h1 {
+    font-size: 50px;
+    font-weight: 650;
+}
+
+.section5 img {
+    height: 400px;
+}
+
+.section6 img {
+    height: 400px;
+}
+
+.section6-texts {
+    width: 30%;
+}
+
+.section6-texts h1 {
+    font-size: 50px;
+    font-weight: 650;
+}
+
+.section6-1 p {
+    font-size: 40px;
+}
+
+@media (max-width:768px) {
+    .third {
+        margin-top: -40px;
+        padding-left: 160px;
+    }
+
+    .third a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .third a:hover {
+        color: red;
+    }
+    .section2 img {
+        width: 360px;
+    }
+
+    .section3 img {
+        width: 360px;
+    }
+    .section4 img {
+        width: 320px;
+    }
+    .section5 img {
+        width: 320px;
+    }
+    .section6 img {
+        width: 320px;
+    }
+
+
+
+}
+
+@media (max-width:425px) {
+    .second {
+        margin-top: -40px;
+        padding-left: 70px;
+    }
+
+    .second a {
+        color: black;
+        text-decoration: none;
+    }
+
+    .second a:hover {
+        color: red;
+    }
+    .section1 h1 {
+        font-size: 40px;
+        max-width: 80%;
+    }
+
+    .section2-texts {
+        width: 90%;
+    }
+
+    .section3-texts {
+        width: 90%;
+    }
+
+    .section4-texts {
+        width: 90%;
+    }
+
+    .section5-texts {
+        width: 90%;
+    }
+
+    .section6-texts {
+        width: 90%;
+    }
+}
+/* @media (max-width:320px) {
+    .second {
+        padding-left: 30px;
+    }
+
+} */
