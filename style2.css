@@ -32,7 +32,7 @@ header button:hover {
 }
 
 .section2-texts {
-    width: 30%;
+    width: 40%;
 }
 
 .section2-texts h1 {
@@ -42,7 +42,8 @@ header button:hover {
 
 
 .section2 img {
-    height: 400px;
+    /* width: 40%; */
+    height: 300px;
 }
 
 .section3-texts {
@@ -55,11 +56,11 @@ header button:hover {
 }
 
 .section3 img {
-    height: 400px;
+    height: 300px;
 }
 
 .section4 img {
-    height: 400px;
+    height: 300px;
 }
 
 .section4-texts {
@@ -81,11 +82,11 @@ header button:hover {
 }
 
 .section5 img {
-    height: 400px;
+    height: 300px;
 }
 
 .section6 img {
-    height: 400px;
+    height: 300px;
 }
 
 .section6-texts {
